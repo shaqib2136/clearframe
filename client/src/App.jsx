@@ -154,7 +154,7 @@ export default function App() {
     setAuthError(null);
     setIsSubmittingAuth(true);
 
-    const endpoint = authMode === 'signup' ? 'http://localhost:5000/api/signup' : 'http://localhost:5000/api/login';
+    const endpoint = authMode === 'signup' ? 'https://clearframe-backend-emlh.onrender.com/api/signup' : 'https://clearframe-backend-emlh.onrender.com/api/login';
 
     try {
       // Attempt to send data to real Node.js + MongoDB backend
